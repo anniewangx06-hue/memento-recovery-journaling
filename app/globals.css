@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;800&family=Patrick+Hand&display=swap');
+:root{--bg:#f3eee3;--card:#fbf8f0;--ink:#465049;--sage:#c3d3bc;--lav:#d6cee4;--blue:#c5d8e3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Nunito,sans-serif}
+main{max-width:760px;margin:auto;padding:20px 16px 130px}
+.card{background:var(--card);border-radius:22px;padding:14px;margin:12px 0;box-shadow:0 4px 14px #0000000f}
+button,.btn{font:800 .95em Nunito,sans-serif;color:var(--ink);background:var(--sage);border:0;border-radius:16px;padding:10px 14px;margin:3px;cursor:pointer;text-decoration:none;display:inline-block}
+input,textarea,select{display:block;width:100%;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--sage);border-radius:14px;padding:9px;margin:3px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.grid button{min-height:90px;margin:0}.grid button:nth-child(3n+2){background:var(--lav)}.grid button:nth-child(3n){background:var(--blue)}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);display:flex;overflow-x:auto;padding:6px}
+nav button{white-space:nowrap;background:none}
+img{max-width:100%;border-radius:12px}iframe{width:100%;height:160px;border:0}
+.polaroid{background:#fffdf8;padding:12px;transform:rotate(-1.5deg);font-family:'Patrick Hand',cursive}
+:root[data-theme="lavender"]{--bg:#efebf5;--sage:#d6cee4;--lav:#c5d8e3;--blue:#c3d3bc}
+:root[data-theme="night"]{--bg:#252c2a;--card:#323b38;--ink:#e8eee6;--sage:#506350;--lav:#575070;--blue:#46606d}
+.polaroid{color:#465049}
